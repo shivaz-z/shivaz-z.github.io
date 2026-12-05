@@ -4,83 +4,78 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shivanand K.P. | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Left Floating Navigation -->
-  <div class="side-nav">
-    <a href="#home" class="nav-btn active" data-tooltip="Home">⌂</a>
-    <a href="#about" class="nav-btn" data-tooltip="About">👤</a>
-    <a href="#skills" class="nav-btn" data-tooltip="Skills">⚙</a>
-    <a href="#resume" class="nav-btn" data-tooltip="Resume">📄</a>
-    <a href="#projects" class="nav-btn" data-tooltip="Projects">💼</a>
-    <a href="#contact" class="nav-btn" data-tooltip="Contact">✉</a>
-  </div>
+  <!-- Left Navigation -->
+  <nav class="side-nav">
+    <a href="#home" class="nav-btn active">⌂</a>
+    <a href="#about" class="nav-btn">👤</a>
+    <a href="#skills" class="nav-btn">⚙</a>
+    <a href="#resume" class="nav-btn">📄</a>
+    <a href="#projects" class="nav-btn">💼</a>
+    <a href="#contact" class="nav-btn">✉</a>
+  </nav>
 
-  <!-- ========== HERO ========== -->
-  <header id="home" class="hero">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="hero-inner">
       <h1>Shivanand K.P.</h1>
-      <p class="hero-role">I'm a <span id="typed"></span></p>
-      <div class="hero-socials">
+      <p class="subtitle">I'm a <span id="typed-text"></span></p>
+      <div class="social-links">
         <a href="https://github.com/shivaz-z" target="_blank">GitHub</a>
         <a href="mailto:shivanandkp668@gmail.com">Email</a>
       </div>
     </div>
   </header>
 
-  <!-- ========== ABOUT ========== -->
-  <section id="about" class="section">
+  <!-- ABOUT -->
+  <section class="section" id="about">
     <div class="container">
-      <h2 class="section-title">About</h2>
-      <p class="section-desc">Hi, I'm Shivanand, a Computer Engineering student passionate about learning programming and building things with code.</p>
+      <h2>About</h2>
+      <p class="lead">Hi, I'm Shivanand, a Computer Engineering student passionate about learning programming and building things with code.</p>
 
-      <div class="about-wrapper">
-        <!-- Photo Side -->
-        <div class="about-photo">
-          <div class="photo-card">
+      <div class="about-grid">
+        <div class="photo-side">
+          <div class="photo-box">
             <div class="avatar">SK</div>
-            <span class="float-badge badge-1">Diploma Student</span>
-            <span class="float-badge badge-2">Fresher</span>
-            <span class="float-badge badge-3">Kerala</span>
+            <span class="badge b1">Diploma Student</span>
+            <span class="badge b2">Fresher</span>
+            <span class="badge b3">Kerala</span>
           </div>
         </div>
 
-        <!-- Content Side -->
-        <div class="about-text">
+        <div class="text-side">
           <h3>Computer Engineering Student.</h3>
           <blockquote>
             “I started my journey in Computer Engineering with curiosity about how software works. I’m currently focusing on programming fundamentals, web technologies and Artificial Intelligence while building practical skills.”
           </blockquote>
 
-          <div class="info-grid">
-            <div class="info-box">
+          <div class="info-cards">
+            <div class="info-card">
               <span>📍</span>
               <div>
                 <small>Location</small>
                 <strong>Kerala, India</strong>
               </div>
             </div>
-            <div class="info-box">
+            <div class="info-card">
               <span>🎓</span>
               <div>
                 <small>Course</small>
                 <strong>Diploma in Computer Engineering</strong>
               </div>
             </div>
-            <div class="info-box">
+            <div class="info-card">
               <span>🏫</span>
               <div>
                 <small>College</small>
-                <strong>EKNM Govt. Polytechnic College</strong>
+                <strong>EKNM Govt. Polytechnic</strong>
               </div>
             </div>
-            <div class="info-box">
+            <div class="info-card">
               <span>✉</span>
               <div>
                 <small>Email</small>
@@ -93,35 +88,35 @@
     </div>
   </section>
 
-  <!-- ========== SKILLS ========== -->
-  <section id="skills" class="section soft">
+  <!-- SKILLS - FANNED STYLE -->
+  <section class="section soft" id="skills">
     <div class="container">
-      <h2 class="section-title">Skills</h2>
-      <p class="section-desc">Languages and tools I have been learning and practising.</p>
+      <h2>Skills</h2>
+      <p class="lead">Languages and tools I have been learning and practising.</p>
 
-      <div class="skills-container">
-        <div class="skill-item">
-          <div class="skill-icon" style="background:#f89820">Ja</div>
+      <div class="skills-fan">
+        <div class="skill-card" style="--i:0">
+          <div class="icon" style="background:#f89820">Ja</div>
           <h4>Java</h4>
           <p>OOP Concepts</p>
         </div>
-        <div class="skill-item">
-          <div class="skill-icon" style="background:#3776ab">Py</div>
+        <div class="skill-card" style="--i:1">
+          <div class="icon" style="background:#3776ab">Py</div>
           <h4>Python</h4>
           <p>Problem Solving</p>
         </div>
-        <div class="skill-item">
-          <div class="skill-icon" style="background:#00599c">C</div>
+        <div class="skill-card" style="--i:2">
+          <div class="icon" style="background:#00599c">C</div>
           <h4>C</h4>
           <p>Fundamentals</p>
         </div>
-        <div class="skill-item">
-          <div class="skill-icon" style="background:#e34c26">&lt;/&gt;</div>
+        <div class="skill-card" style="--i:3">
+          <div class="icon" style="background:#e34c26">&lt;/&gt;</div>
           <h4>HTML</h4>
           <p>Web Structure</p>
         </div>
-        <div class="skill-item">
-          <div class="skill-icon" style="background:#00758f">DB</div>
+        <div class="skill-card" style="--i:4">
+          <div class="icon" style="background:#00758f">DB</div>
           <h4>MySQL</h4>
           <p>Database</p>
         </div>
@@ -129,41 +124,39 @@
     </div>
   </section>
 
-  <!-- ========== RESUME ========== -->
-  <section id="resume" class="section">
+  <!-- RESUME -->
+  <section class="section" id="resume">
     <div class="container">
-      <h2 class="section-title">Resume</h2>
-      <p class="section-desc">My education and early professional learning experience.</p>
+      <h2>Resume</h2>
+      <p class="lead">My education and early professional learning experience.</p>
 
-      <div class="resume-box">
+      <div class="resume-summary">
         <h3>Shivanand K.P.</h3>
         <p>Diploma Computer Engineering student with strong interest in programming, web development and Artificial Intelligence. Currently building foundational skills and looking for opportunities to learn through projects and internships.</p>
       </div>
 
       <div class="timeline">
-        <div class="timeline-item">
+        <div class="item">
           <div class="dot"></div>
-          <div class="content">
+          <div>
             <span class="label">EDUCATION</span>
             <h3>Diploma in Computer Engineering</h3>
             <h4>EKNM Govt. Polytechnic College, Thrikkaripur</h4>
             <p>Currently pursuing diploma studies. Building a foundation in programming, software and computer engineering.</p>
           </div>
         </div>
-
-        <div class="timeline-item">
+        <div class="item">
           <div class="dot"></div>
-          <div class="content">
+          <div>
             <span class="label">INTERNSHIP</span>
             <h3>Artificial Intelligence Internship</h3>
             <h4>Softronics · 1 Month</h4>
             <p>Completed a one-month internship focused on Artificial Intelligence and gained introductory exposure to the field.</p>
           </div>
         </div>
-
-        <div class="timeline-item">
+        <div class="item">
           <div class="dot"></div>
-          <div class="content">
+          <div>
             <span class="label">CURRENT STATUS</span>
             <h3>Fresher</h3>
             <h4>Open to learning opportunities</h4>
@@ -174,21 +167,19 @@
     </div>
   </section>
 
-  <!-- ========== PROJECTS ========== -->
-  <section id="projects" class="section soft">
+  <!-- PROJECTS -->
+  <section class="section soft" id="projects">
     <div class="container">
-      <h2 class="section-title">Projects</h2>
-      <p class="section-desc">A collection of projects crafted for learning and growth.</p>
+      <h2>Projects</h2>
+      <p class="lead">A collection of projects crafted for learning and growth.</p>
 
-      <div class="project-card">
-        <div class="project-left">
-          <span class="project-num">01</span>
-        </div>
-        <div class="project-right">
+      <div class="project">
+        <div class="num">01</div>
+        <div>
           <span class="status">In Progress</span>
           <h3>Project in Progress</h3>
           <p>Currently developing a project as part of my learning journey. Details, features and screenshots will be updated soon.</p>
-          <div class="tech-tags">
+          <div class="tags">
             <span>Learning</span>
             <span>In Development</span>
           </div>
@@ -197,16 +188,16 @@
     </div>
   </section>
 
-  <!-- ========== CONTACT ========== -->
-  <section id="contact" class="contact">
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
     <div class="container">
       <h2>Let's Connect</h2>
       <p>I'm always interested in learning, sharing ideas and connecting with people in technology.</p>
-      <div class="contact-btns">
-        <a href="mailto:shivanandkp668@gmail.com" class="btn-primary">Email Me</a>
-        <a href="https://github.com/shivaz-z" target="_blank" class="btn-outline">GitHub ↗</a>
+      <div class="btns">
+        <a href="mailto:shivanandkp668@gmail.com" class="btn primary">Email Me</a>
+        <a href="https://github.com/shivaz-z" target="_blank" class="btn outline">GitHub ↗</a>
       </div>
-      <p class="mail">shivanandkp668@gmail.com</p>
+      <p class="email">shivanandkp668@gmail.com</p>
     </div>
   </section>
 
