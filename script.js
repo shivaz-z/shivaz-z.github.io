@@ -1,47 +1,43 @@
-// Typing effect
-const words = ["Developer", "Student", "Learner", "Tech Enthusiast"];
-let wordIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-const typedEl = document.getElementById("typed-text");
+// Typing Effect
+const texts = ["Developer", "Student", "Learner", "Tech Enthusiast"];
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
 
-function type() {
-  const current = words[wordIndex];
-  if (isDeleting) {
-    typedEl.textContent = current.substring(0, charIndex - 1);
-    charIndex--;
+(function type() {
+  if (count === texts.length) count = 0;
+  currentText = texts[count];
+  letter = currentText.slice(0, ++index);
+
+  document.getElementById("typed").textContent = letter;
+
+  if (letter.length === currentText.length) {
+    count++;
+    index = 0;
+    setTimeout(type, 1500);
   } else {
-    typedEl.textContent = current.substring(0, charIndex + 1);
-    charIndex++;
+    setTimeout(type, 100);
   }
+})();
 
-  if (!isDeleting && charIndex === current.length) {
-    isDeleting = true;
-    setTimeout(type, 1400);
-  } else if (isDeleting && charIndex === 0) {
-    isDeleting = false;
-    wordIndex = (wordIndex + 1) % words.length;
-    setTimeout(type, 400);
-  } else {
-    setTimeout(type, isDeleting ? 50 : 90);
-  }
-}
-type();
-
-// Active nav on scroll
+// Active Nav on Scroll
 const sections = document.querySelectorAll("section, header");
-const navItems = document.querySelectorAll(".nav-item");
+const navBtns = document.querySelectorAll(".nav-btn");
 
 window.addEventListener("scroll", () => {
   let current = "";
-  sections.forEach(sec => {
-    const top = sec.offsetTop - 120;
-    if (scrollY >= top) current = sec.getAttribute("id");
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop;
+    if (scrollY >= sectionTop - 200) {
+      current = section.getAttribute("id");
+    }
   });
-  navItems.forEach(item => {
-    item.classList.remove("active");
-    if (item.getAttribute("href") === "#" + current) {
-      item.classList.add("active");
+
+  navBtns.forEach(btn => {
+    btn.classList.remove("active");
+    if (btn.getAttribute("href") === "#" + current) {
+      btn.classList.add("active");
     }
   });
 });
